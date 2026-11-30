@@ -9,7 +9,7 @@
     </button>
   </div>
   <div>
-    <a href="${ema:homeUrl}" aria-label="Go Home" title="Go Home">
+    <a href="${ema:homeUrl}" aria-label="Go Home" title="Go Home" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -18,7 +18,7 @@
     </a>
   </div>
   <div>
-    <a href="${ema:indexUrl}" aria-label="View Index" title="View Index">
+    <a href="${ema:indexUrl}" aria-label="View Index" title="View Index" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -27,7 +27,7 @@
     </a>
   </div>
   <div>
-    <a href="${ema:tagIndexUrl}" aria-label="View Tags" title="View Tags">
+    <a href="${ema:tagIndexUrl}" aria-label="View Tags" title="View Tags" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -37,7 +37,7 @@
     </a>
   </div>
   <div>
-    <a href="${ema:taskIndexUrl}" aria-label="View Tasks" title="View Tasks">
+    <a href="${ema:taskIndexUrl}" aria-label="View Tasks" title="View Tasks" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -46,7 +46,7 @@
     </a>
   </div>
   <div>
-    <a href="https://developing.today" target="_blank" rel="noopener noreferrer" aria-label="developing.today website" title="developing.today (Emanote ${ema:version})">
+    <a href="https://developing.today" target="_blank" rel="noopener noreferrer" aria-label="developing.today website" title="developing.today (Emanote ${ema:version})" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
@@ -58,7 +58,7 @@
     </a>
   </div>
   <div>
-    <a href="${value:editBaseUrl}/${ema:note:source-path}" aria-label="Edit This Page" title="Edit This Page">
+    <a href="${value:editBaseUrl}/${ema:note:source-path}" aria-label="Edit This Page" title="Edit This Page" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -67,7 +67,7 @@
     </a>
   </div>
   <div>
-    <a href="${value:deleteBaseUrl}/${ema:note:source-path}" aria-label="Delete This Page" title="Delete This Page">
+    <a href="${value:deleteBaseUrl}/${ema:note:source-path}" aria-label="Delete This Page" title="Delete This Page" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -76,7 +76,7 @@
     </a>
   </div>
   <div>
-    <a href="${value:newBaseUrl}" aria-label="New Note" title="New Note">
+    <a href="${value:newBaseUrl}" aria-label="New Note" title="New Note" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -86,7 +86,7 @@
     </a>
   </div>
   <div>
-    <a href="${value:newBaseUrl}/${ema:note:source-file-base}" aria-label="New Note in Folder" title="New note in ${ema:note:source-file-base}/">
+    <a href="${value:newBaseUrl}/${ema:note:source-file-base}" aria-label="New Note in Folder" title="New note in ${ema:note:source-file-base}/" class="inline-block rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-${theme}-500">
       <svg style="width: 1rem; height: 1rem;" width="16" height="16" class="hover:text-${theme}-700" fill="none" stroke="currentColor"
           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
