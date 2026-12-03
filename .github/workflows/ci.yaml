@@ -19,7 +19,7 @@ jobs:
     environment: ci
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Verify central dispatch pins stay synchronized
         run: |
           python3 - <<'PY'
@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out centralized dispatch action dependencies
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: developing-today/code
           ref: e854869564836b813919c959e9126697a63359dd

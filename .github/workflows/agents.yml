@@ -35,7 +35,7 @@ permissions:
 
 jobs:
   scheduled:
-    uses: developing-today/code/.github/workflows/pm-scheduled.yml@286d33b0cf7011238bbae162a2864bd4f63839ef
+    uses: developing-today/code/.github/workflows/pm-scheduled.yml@4f161acdc0591e0ca84e108df82cec6ed24ff27c
     permissions:
       id-token: write
       contents: read
