@@ -33,7 +33,7 @@ jobs:
               raise SystemExit('Update the central checkout and pm-dispatch-ci-fix action pins together')
           PY
       - uses: DeterminateSystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590
-      - uses: DeterminateSystems/magic-nix-cache-action@d0ed438391ae44bce49f44797e2a0e71d8dcb232
+      - uses: DeterminateSystems/magic-nix-cache-action@7a757cab7ee1211f45fdf169aa82f04b7296e697
       - run: nix build -o ./_site
       - name: Verify configured page-action links
         run: |
@@ -45,7 +45,7 @@ jobs:
           grep -Fq "href='${new_base_url}/Pages/file' aria-label='New Note in Folder'" "$page"
           ! grep -Fq '${value:' "$page"
       - if: inputs.upload-artifact
-        uses: actions/upload-pages-artifact@5f327015a708106f6f1b7c9a633901af30fe80cb
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
   ci-fix:
     needs: [ci]
     if: failure()
@@ -61,7 +61,7 @@ jobs:
           repository: developing-today/code
           ref: e854869564836b813919c959e9126697a63359dd
           path: .pm-central
-      - uses: developing-today/code/.github/actions/pm-dispatch-ci-fix@e854869564836b813919c959e9126697a63359dd
+      - uses: developing-today/code/.github/actions/pm-dispatch-ci-fix@74b6f6bd49cc3c84b43e04afdd558dc3bedc7768
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

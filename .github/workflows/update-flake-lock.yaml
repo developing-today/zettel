@@ -19,8 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: DeterminateSystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590
-      - uses: DeterminateSystems/magic-nix-cache-action@d0ed438391ae44bce49f44797e2a0e71d8dcb232
-      - uses: DeterminateSystems/update-flake-lock@2d20670dee184235aea7f5a3b34f8be1f72e8f41
+      - uses: DeterminateSystems/magic-nix-cache-action@7a757cab7ee1211f45fdf169aa82f04b7296e697
+      - uses: DeterminateSystems/update-flake-lock@3416ece8e0dff9fb7285f97655cd24c6f14167eb
         with:
           pr-title: "nix: Update flake.lock"
           pr-labels: |
