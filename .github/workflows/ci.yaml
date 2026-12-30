@@ -61,7 +61,7 @@ jobs:
           repository: developing-today/code
           ref: e854869564836b813919c959e9126697a63359dd
           path: .pm-central
-      - uses: developing-today/code/.github/actions/pm-dispatch-ci-fix@74b6f6bd49cc3c84b43e04afdd558dc3bedc7768
+      - uses: developing-today/code/.github/actions/pm-dispatch-ci-fix@74bc2ac68a49ce6814023118d11d8028ab0a1333
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
